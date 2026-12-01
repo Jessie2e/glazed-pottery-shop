@@ -232,7 +232,7 @@ export default function CollectionPage({
   const collection = isAll
     ? {
         id: 'all',
-        label: 'View All',
+        label: 'Shop All',
         title: 'Shop All Pottery',
         description:
           'Explore all of the handmade pieces currently available from Glazed Pottery.',
@@ -333,7 +333,7 @@ export default function CollectionPage({
             className={isAll ? 'is-active' : ''}
             onClick={() => switchCollection('all')}
           >
-            VIEW ALL
+            SHOP ALL
           </button>
 
           {collections.map((item) => (

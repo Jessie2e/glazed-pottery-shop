@@ -11,7 +11,7 @@ export const collections = [
       'Chip + dip platters, berry bowls, plates and functional pieces made to earn their place at the table.',
     featuredName: 'Matte Black Chip + Dip',
     image: '/assets/chip-dip-black.jpeg',
-    imagePosition: '50% 72%',
+    imagePosition: '50% 100%',
     theme: 'charcoal',
     productCategories: ['Chip and dips', 'Berry bowl / colander', 'Plates'],
   },
@@ -80,6 +80,13 @@ export default function ShopSection({ onOpenCollection }) {
               {collection.label}
             </button>
           ))}
+          <button
+            type="button"
+            className="collection-shop__all-tab"
+            onClick={() => onOpenCollection('all')}
+          >
+            Shop All <ArrowRight size={15} aria-hidden="true" />
+          </button>
         </div>
       </div>
 

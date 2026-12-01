@@ -238,6 +238,7 @@ export default function App() {
         cartCount={cartCount}
         onCartOpen={() => setCartOpen(true)}
         onNavigate={navigateHome}
+        onOpenCollection={openCollection}
       />
       <button
   className="mobile-cart-fab"
